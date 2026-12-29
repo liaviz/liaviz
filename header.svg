@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Lia Vizcaíno, desarrolladora full stack junior en Tenerife">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe3ee"/>
+      <stop offset="0.55" stop-color="#ffc2d9"/>
+      <stop offset="1" stop-color="#f991b9"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1200" height="320" rx="24"/></clipPath>
+  </defs>
+  <style>
+    .t { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .m { font-family: Consolas, Menlo, 'DejaVu Sans Mono', monospace; }
+    .cursor { animation: blink 1.2s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <circle cx="1010" cy="96" r="50" fill="#fff" opacity="0.65"/>
+    <path d="M600 320 L790 236 L880 196 L952 142 L974 150 L998 140 L1062 196 L1200 262 V320 Z" fill="#d6336c" opacity="0.55"/>
+    <path d="M420 320 C500 296 560 278 640 278 S760 300 840 300 S980 280 1040 280 S1150 298 1200 298 V320 Z" fill="#a61e4d" opacity="0.55"/>
+    <text class="m" x="70" y="92" font-size="24" fill="#a61e4d">&lt;hola&gt; soy</text>
+    <text class="t" x="66" y="168" font-size="70" font-weight="700" fill="#7a1238">Lia Vizcaíno</text>
+    <text class="t" x="70" y="216" font-size="28" fill="#8a1742">Desarrolladora Full Stack Junior</text>
+    <text class="m" x="70" y="262" font-size="22" fill="#a61e4d">código + marketing <tspan class="cursor">_</tspan></text>
+  </g>
+</svg>
