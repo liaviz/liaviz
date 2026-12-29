@@ -23,7 +23,7 @@ Esa mezcla me ayuda a pensar en las dos caras de un proyecto: que el código fun
 
 </div>
 
-## 🎀 Tecnologías
+##  Tecnologías
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-D6336C?style=flat-square&logo=python&logoColor=white" alt="Python">
@@ -35,7 +35,7 @@ Esa mezcla me ayuda a pensar en las dos caras de un proyecto: que el código fun
   <img src="https://img.shields.io/badge/WordPress-D6336C?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress">
 </p>
 
-## 💖 Proyectos destacados
+##  Proyectos destacados
 
 ### 🪸 [CoralCheck](https://coralcheck.com)
 
